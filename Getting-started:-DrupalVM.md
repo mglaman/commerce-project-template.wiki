@@ -19,16 +19,19 @@ The configuration for DrupalVM is in the `vm` directory. This project is set up 
 * `prod.config.yml`: This is configuration used to override `config.yml` when deployed with the prod flag.
 * `vagrant.config.yml`: This is configuration used for the local Vagrant environment.
 
+### Configure `config.yml`
+
+Change the `drupal_domain` to be a domain of your choice. This could be `myawesomesite.com` for example.
+
 ### Configure `vagrant.config.yml`
 
-You will want to modify the `vagrant_hostname` and `vagrant_machine_name` to match your desired hostname and machine name. Or use them, for example, if setting up a Drupal Commerce 2.0 contribution environment!
+You should be fine with this, out of the box! Your local environment domain is `"local.{{ drupal_domain }}"`
 
 ### Config `prod.config.yml`
 
 You will want to adjust the following items:
 
 * `drupal_deploy_repo`: This is a Git URL to your project for deployment.
-* `drupal_domain`: Your domain
 
 
 Full configuration documentation can be found at http://docs.drupalvm.com/en/latest/getting-started/configure-drupalvm/.

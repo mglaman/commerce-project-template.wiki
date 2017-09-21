@@ -1,0 +1,1 @@
+This section outlines how to use this project with DrupalVM on the [drupalvm-config](https://github.com/mglaman/commerce-project-template/tree/drupalvm-config) branch.
